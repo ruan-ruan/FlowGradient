@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowGradient Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 800px;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: white;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      color: white;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: rgba(255, 255, 255, 0.2);
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+      backdrop-filter: blur(5px);
+    }
+
+    .btn:hover {
+      background-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .box {
+      width: 200px;
+      height: 200px;
+      margin: 20px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="gradient-container">
+    <h1>FlowGradient</h1>
+    <p>让每个网站都拥有灵动的生命之光</p>
+    <a href="#" class="btn">立即使用</a>
+    
+    <div class="examples">
+      <h2 style="color: white; margin-top: 50px;">效果示例</h2>
+      <div class="box" id="box1"></div>
+      <div class="box" id="box2"></div>
+      <div class="box" id="box3"></div>
+    </div>
+  </div>
+
+  <!-- 引入 FlowGradient 插件 -->
+  <script src="src/index.js"></script>
+  
+  <script>
+    // 初始化 FlowGradient
+    new FlowGradient('#gradient-container', {
+      colors: ['#ff6b6b', '#4ecdc4', '#45b7d1', '#f9ca24'],
+      duration: 10,
+      angle: 45
+    });
+
+    // 示例 1: 不同颜色组合
+    new FlowGradient('#box1', {
+      colors: ['#ff9a9e', '#fecfef', '#fecfef', '#fad0c4'],
+      duration: 6,
+      angle: 90
+    });
+
+    // 示例 2: 快速流动效果
+    new FlowGradient('#box2', {
+      colors: ['#a8edea', '#fed6e3', '#a8edea', '#fed6e3'],
+      duration: 3,
+      angle: 135
+    });
+
+    // 示例 3: 柔和渐变
+    new FlowGradient('#box3', {
+      colors: ['#d299c2', '#fef9d7', '#d299c2', '#fef9d7'],
+      duration: 12,
+      angle: 0
+    });
+  </script>
+</body>
+</html>
